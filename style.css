@@ -1,0 +1,83 @@
+/* Styling for the single Year heading */
+#calendar-year {
+  text-align: center;
+  font-size: 3rem;
+  color: #2c3e50;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+/* Rest of the existing styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7f6;
+  padding: 20px;
+}
+
+#calendar-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.month {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.month h3 {
+  text-align: center;
+  color: #34495e;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.day-name {
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.75rem;
+  color: #bdc3c7;
+  padding-bottom: 5px;
+}
+
+.day {
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.empty {
+  cursor: default;
+  border: none;
+  background: transparent;
+}
+
+.day:hover:not(.empty) {
+  background-color: #e8f4fd;
+}
+
+.day.active {
+  background-color: #e74c3c !important; /* Changed to red for contrast */
+  color: white;
+  border-color: #c0392b;
+  font-weight: bold;
+}
